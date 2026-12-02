@@ -13,6 +13,7 @@ A remote MCP server that connects the AI you already use to your own trading acc
 
 <p align="center">
 <a href="https://cursor.com/install-mcp?name=traderwai&config=eyJ1cmwiOiJodHRwczovL21jcC50cmFkZXJ3YWkuY29tIn0%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add TraderWAI MCP server to Cursor" height="32"></a>
+<a href="https://kiro.dev/launch/mcp/add?name=traderwai&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.traderwai.com%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D"><img src="https://kiro.dev/images/add-to-kiro.svg" alt="Add TraderWAI MCP server to Kiro" height="32"></a>
 </p>
 
 <p align="center">
@@ -45,7 +46,7 @@ MetaTrader 4 and 5, cTrader, TradeLocker, Match-Trader, DXtrade (beta), Capital.
 
 ## Supported AIs
 
-Claude, ChatGPT, Grok, Gemini (Gemini CLI), Perplexity (beta), Cursor and any MCP client that supports remote Streamable HTTP servers with OAuth (VS Code with GitHub Copilot, Claude Code, OpenAI Codex and others).
+Claude, ChatGPT, Grok, Gemini (Gemini CLI), Perplexity (beta), Cursor, Kiro and any MCP client that supports remote Streamable HTTP servers with OAuth (VS Code with GitHub Copilot, Claude Code, OpenAI Codex and others).
 
 ## Connect it
 
@@ -63,6 +64,7 @@ You need a free TraderWAI account ([sign up](https://traderwai.com)); the first 
 | **Gemini CLI** | `gemini mcp add --transport http traderwai https://mcp.traderwai.com`, then `/mcp auth traderwai` · [settings.json](examples/gemini-cli/settings.json) |
 | **OpenAI Codex** | `codex mcp add traderwai --url https://mcp.traderwai.com`, then `codex mcp login traderwai` · [config.toml](examples/codex/config.toml) |
 | **Cursor** | [One-click install](https://cursor.com/install-mcp?name=traderwai&config=eyJ1cmwiOiJodHRwczovL21jcC50cmFkZXJ3YWkuY29tIn0%3D) · [starter project](#use-it-in-cursor) · Cursor plugin in this repo ([`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json), [`mcp.json`](mcp.json), [skill](skills/traderwai-trading/SKILL.md)) or [`.cursor/mcp.json`](examples/cursor/.cursor/mcp.json) |
+| **Kiro** | [One-click install](https://kiro.dev/launch/mcp/add?name=traderwai&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.traderwai.com%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) (Add to Kiro), then sign in when Kiro opens the OAuth screen |
 | **VS Code** (GitHub Copilot) | [`.vscode/mcp.json`](examples/vscode/.vscode/mcp.json) |
 | **Any other MCP client** | Add a remote Streamable HTTP server with the URL above, or use the JSON below |
 
