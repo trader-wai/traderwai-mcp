@@ -65,6 +65,7 @@ You need a free TraderWAI account ([sign up](https://traderwai.com)); the first 
 | **OpenAI Codex** | `codex mcp add traderwai --url https://mcp.traderwai.com`, then `codex mcp login traderwai` · [config.toml](examples/codex/config.toml) |
 | **Cursor** | [One-click install](https://cursor.com/install-mcp?name=traderwai&config=eyJ1cmwiOiJodHRwczovL21jcC50cmFkZXJ3YWkuY29tIn0%3D) · [starter project](#use-it-in-cursor) · Cursor plugin in this repo ([`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json), [`mcp.json`](mcp.json), [skill](skills/traderwai-trading/SKILL.md)) or [`.cursor/mcp.json`](examples/cursor/.cursor/mcp.json) |
 | **Kiro** | [One-click install](https://kiro.dev/launch/mcp/add?name=traderwai&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.traderwai.com%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) (Add to Kiro), then sign in when Kiro opens the OAuth screen |
+| **Google Antigravity** | Plugin in this repo ([`.antigravity-plugin/plugin.json`](.antigravity-plugin/plugin.json), [`mcp_config.json`](mcp_config.json), [skill](skills/traderwai-trading/SKILL.md)), or add `https://mcp.traderwai.com` under Manage MCP Servers |
 | **VS Code** (GitHub Copilot) | [`.vscode/mcp.json`](examples/vscode/.vscode/mcp.json) |
 | **Any other MCP client** | Add a remote Streamable HTTP server with the URL above, or use the JSON below |
 

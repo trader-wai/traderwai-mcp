@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "traderwai",
+  "displayName": "TraderWAI",
+  "version": "1.0.0",
+  "description": "Live market charts, strategy backtests on 1-minute data and orders with a mandatory stop loss on your own broker account, through a hosted MCP server.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show me a 1-hour gold chart and mark the key support and resistance levels",
+    "Backtest buying EUR/USD when it breaks the Asian session high over the last 6 months",
+    "Write a script that checks my open positions and tells me which ones have no take profit"
+  ],
+  "author": {
+    "name": "FLEXIN AGILE LTD (TraderWAI)",
+    "email": "info@traderwai.com",
+    "url": "https://traderwai.com"
+  },
+  "homepage": "https://traderwai.com",
+  "repository": "https://github.com/trader-wai/traderwai-mcp",
+  "license": "CC-BY-4.0",
+  "keywords": ["trading", "backtesting", "market data", "forex", "crypto", "metatrader", "ctrader", "broker"]
+}
